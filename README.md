@@ -6,7 +6,7 @@ I'm 18, based in Visakhapatnam, India. I make 2D animated Telugu videos and quiz
 
 ## What I work on
 
-- **Videos:** Telugu comedy and quiz Shorts on YouTube ([TejeshX88](https://www.youtube.com/channel/UCOKWWYiNHqJ3o-uBalJVA0Q)), edited in DaVinci Resolve.
+- **Videos:** Telugu comedy and quiz Shorts on YouTube ([TejeshX88](https://www.youtube.com/channel/UCOKWWYiNHqJ3o-uBalJVA0Q) and [360 Motion](https://www.youtube.com/channel/UCj5ykn180iiO9H6CzWN4H5g)), edited in DaVinci Resolve.
 - **Apps and games:** small projects in Python, JavaScript and web tech.
 - **Learning:** AI agents, automation and game development (Unity, Blender, C#).
 
@@ -23,4 +23,4 @@ Most of this code was built with AI assistance, and each project says so.
 
 ## Languages and tools
 
-Python · JavaScript · HTML/CSS · C++ (basics) · DaVinci Resolve · Git
+Python · JavaScript · HTML/CSS · DaVinci Resolve · Git
