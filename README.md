@@ -16,7 +16,7 @@ I'm 18, based in Visakhapatnam, India. I make 2D animated Telugu videos and quiz
 | --- | --- |
 | [Zonefall: Arena Legends](https://github.com/tejavision/Zonefall_Arena21) | Offline 2D survival shooter for Android and desktop browsers, 120 campaign missions |
 | [Calculate.ai](https://github.com/tejavision/Zonefall_Arena21/tree/main/calculate-ai-pwa) | Calculator PWA with an AI page for word problems (the AI page needs a small backend to work) |
-| [Jarvis All-in-One](https://github.com/tejavision/Zonefall_Arena21/tree/main/jarvis-all-in-one) | Python/Tkinter desktop assistant for Windows with several AI providers |
+| [Jarvis All-in-One](https://github.com/tejavision/Zonefall_Arena21/tree/main/jarvis-all-in-one) | Python/Tkinter desktop assistant for Windows with several AI providers. Built by me using AI vibe coding. |
 | [Consistent 2D Reels skill](https://github.com/tejavision/Zonefall_Arena21/tree/main/consistent-2d-reels) | Instructions for making 2D animated reels with a consistent style |
 
 Most of this code was built with AI assistance, and each project says so.
