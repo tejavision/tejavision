@@ -1,6 +1,6 @@
 # Teja Vasupalli
 
-I'm 18, in Visakhapatnam, India. I build games and small tools, and make Telugu videos, under the name Divine Studio. Most of the code here is built with AI assistance, and each project's README says where.
+I'm based in Visakhapatnam, India. I build games and small tools, and make Telugu videos, under the name Divine Studio. Most of the code here is built with AI assistance, and each project's README says where.
 
 ## Zonefall: Arena Legends
 
