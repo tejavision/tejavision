@@ -1,26 +1,25 @@
-# Hi, I'm Tejesh (Teja) 👋
+# Teja Vasupalli
 
-I'm 18, based in Visakhapatnam, India. I make 2D animated Telugu videos and quiz Shorts for YouTube, and I build small apps and games, mostly with AI tools helping me write the code.
+I'm 18, in Visakhapatnam, India. I build games and small tools, and make Telugu videos, under the name Divine Studio. Most of the code here is built with AI assistance, and each repo says how.
+
+## Zonefall: Arena Legends
+
+A top-down 2D survival shooter that runs offline in one HTML file. A closing zone, bots hunting you, 120 campaign missions across 23 arenas, and touch controls on a phone.
+
+[Repo and how to play](https://github.com/tejavision/Zonefall_Arena21)
+
+## The Age of Robotic Singularity
+
+A short, free book about what changes when a machine can improve itself. EPUB and PDF.
+
+[Read it](https://github.com/tejavision/the-age-of-robotic-singularity)
+
+## Telugu videos
+
+2D animated comedy and quiz Shorts on [TejeshX88](https://www.youtube.com/channel/UCOKWWYiNHqJ3o-uBalJVA0Q) and [360 Motion](https://www.youtube.com/channel/UCj5ykn180iiO9H6CzWN4H5g), edited in DaVinci Resolve.
 
 హాయ్, నేను తేజేష్. విశాఖపట్నం నుండి. తెలుగు వీడియోలు, షార్ట్స్, చిన్న యాప్స్ మరియు గేమ్స్ చేస్తాను.
 
-## What I work on
+## Smaller projects
 
-- **Videos:** Telugu comedy and quiz Shorts on YouTube ([TejeshX88](https://www.youtube.com/channel/UCOKWWYiNHqJ3o-uBalJVA0Q) and [360 Motion](https://www.youtube.com/channel/UCj5ykn180iiO9H6CzWN4H5g)), edited in DaVinci Resolve.
-- **Apps and games:** small projects in Python, JavaScript and web tech.
-- **Learning:** AI agents, automation and game development (Unity, Blender, C#).
-
-## Projects
-
-| Project | What it is |
-| --- | --- |
-| [Zonefall: Arena Legends](https://github.com/tejavision/Zonefall_Arena21) | Offline 2D survival shooter for Android and desktop browsers, 120 campaign missions |
-| [Calculate.ai](https://github.com/tejavision/Zonefall_Arena21/tree/main/calculate-ai-pwa) | Calculator PWA with an AI page for word problems (the AI page needs a small backend to work) |
-| [Jarvis All-in-One](https://github.com/tejavision/Zonefall_Arena21/tree/main/jarvis-all-in-one) | Python/Tkinter desktop assistant for Windows with several AI providers. Built by me using AI vibe coding. |
-| [Consistent 2D Reels skill](https://github.com/tejavision/Zonefall_Arena21/tree/main/consistent-2d-reels) | Instructions for making 2D animated reels with a consistent style |
-
-Most of this code was built with AI assistance, and each project says so.
-
-## Languages and tools
-
-Python · JavaScript · HTML/CSS · DaVinci Resolve · Git
+Inside the Zonefall repo: a calculator PWA, a Python desktop assistant, and instructions for making 2D reels. Python, JavaScript, HTML/CSS, C++.
