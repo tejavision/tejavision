@@ -1,6 +1,6 @@
 # Teja Vasupalli
 
-I build small games and tools, and make Telugu animation Shorts. Most of the code here is built with AI assistance, and each project's README says where.
+I build small games and tools, and make Telugu animation Shorts. Most of the code here is built with AI assistance.
 
 **Right now:** Zonefall: Arena Legends, a 2D survival shooter with 120 missions that runs offline in one HTML file.
 
