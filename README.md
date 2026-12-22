@@ -6,11 +6,11 @@ I build small games and tools, and make Telugu animation Shorts. Most of the cod
 
 ## What I'm building
 
-- **[Zonefall: Arena Legends](https://github.com/tejavision/Zonefall_Arena21)** — offline 2D survival shooter for Android and the browser. 120 campaign missions, 23 arenas, bot battles, touch controls.
-- **[Nightshift](https://github.com/tejavision/nightshift)** — 2D side-view shooter for Android in a single HTML file. Ten levels, two boss fights, no permissions, fully offline.
-- **[SafeSlot](https://github.com/tejavision/SafeSlot)** — offline Android password manager. No ads, no subscription, encrypted on the phone.
-- **[SquatAlarm](https://github.com/tejavision/SquatAlarm)** — Android alarm that only stops when you do the squats.
-- **[The Age of Robotic Singularity](https://github.com/tejavision/the-age-of-robotic-singularity)** — a short free book about what changes when a machine can improve itself. EPUB and PDF.
+- **[Zonefall: Arena Legends](https://github.com/tejavision/Zonefall_Arena21)**. Offline 2D survival shooter for Android and the browser. 120 campaign missions, 23 arenas, bot battles, touch controls.
+- **[Nightshift](https://github.com/tejavision/nightshift)**. 2D side-view shooter for Android in a single HTML file. Ten levels, two boss fights, no permissions, fully offline.
+- **[SafeSlot](https://github.com/tejavision/SafeSlot)**. Offline Android password manager. No ads, no subscription, encrypted on the phone.
+- **[SquatAlarm](https://github.com/tejavision/SquatAlarm)**. Android alarm that only stops when you do the squats.
+- **[The Age of Robotic Singularity](https://github.com/tejavision/the-age-of-robotic-singularity)**. A short free book about what changes when a machine can improve itself. EPUB and PDF.
 
 ## Telugu videos
 
