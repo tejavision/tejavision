@@ -2,6 +2,16 @@
 
 I build small games and tools, and make Telugu animation Shorts. Most of the code here is built with AI assistance.
 
+**23 pull requests of mine are merged in other people's projects.** Their maintainers, in their own words:
+
+> "Thanks @tejavision, merged." — **Drix10**, [ai-resources](https://github.com/Drix10/ai-resources/pull/249), 18 PRs merged there
+>
+> "Thank you @tejavision — format is clean and all 6 checks are green... Appreciate you sticking with the CI/format rounds." — **zeyadelshreef99**, [local-memory-bridge #34](https://github.com/zeyadelshreef99/local-memory-bridge/pull/34)
+>
+> "@tejavision thank you for the contribution! This is merged now and will go out in the next release." — **joshsny**, [Gradiated #275](https://github.com/Gradiated/grad/pull/275)
+>
+> "I really appreciate you taking the time to contribute." — **codePascal**, [transcripts18xx #22](https://github.com/codePascal/transcripts18xx/pull/22)
+
 **Play something right now:** [Zonefall: Arena Legends](https://tejavision.github.io/Zonefall_Arena21/) — a 2D survival shooter with 120 missions, in the browser, nothing to install. [Nightshift](https://tejavision.github.io/nightshift/) — a side-view shooter with ten levels, same deal.
 
 <img src="https://raw.githubusercontent.com/tejavision/nightshift/main/docs/screen-gameplay.png" alt="Nightshift, level 3: Back Alleys" width="300" />
@@ -58,20 +68,6 @@ Pull requests I wrote and got merged into other people's projects. Each one is a
 - Suggested `pub get` and the tests for Dart and Flutter apps — [#51](https://github.com/modjolt/modjolt/pull/51)
 
 Six more are open right now and thirteen were closed without merge, mostly duplicates of a fix that landed first or already fixed upstream. In the projects above the maintainer assigned me follow-up issues after the first merges.
-
-### What the maintainers said
-
-> "Thank you @tejavision — format is clean and all 6 checks are green now (Ubuntu + Windows, Python 3.12–3.14). The marked relaxed fallback is exactly the right behavior... Appreciate you sticking with the CI/format rounds."
-> — zeyadelshreef99, local-memory-bridge, on #34
-
-> "@tejavision thank you for the contribution! This is merged now and will go out in the next release."
-> — joshsny, Gradiated, on #275
-
-> "A shortened month like "Dec 3" or "Oct-Nov" no longer gets a correct article rejected; today's run lost seven sources to this."
-> — Drix10, ai-resources, on #312
-
-> "I really appreciate you taking the time to contribute. If you'd like to help further, feel free to pick up any open issue or open a new one to discuss an idea first."
-> — codePascal, transcripts18xx, on #22
 
 ## Telugu videos
 
