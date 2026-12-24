@@ -14,9 +14,12 @@ I build small games and tools, and make Telugu animation Shorts. Most of the cod
 
 **Play something right now:** [Zonefall: Arena Legends](https://tejavision.github.io/Zonefall_Arena21/) — a 2D survival shooter with 120 missions, in the browser, nothing to install. [Nightshift](https://tejavision.github.io/nightshift/) — a side-view shooter with ten levels, same deal.
 
-<img src="https://raw.githubusercontent.com/tejavision/nightshift/main/docs/screen-gameplay.png" alt="Nightshift, level 3: Back Alleys" width="300" />
+<p>
+<img src="https://raw.githubusercontent.com/tejavision/Zonefall_Arena21/main/docs/zonefall-mission-1.png" alt="Zonefall, mission 1: Training Grounds" width="330" />
+<img src="https://raw.githubusercontent.com/tejavision/nightshift/main/docs/screen-gameplay.png" alt="Nightshift, level 3: Back Alleys" width="330" />
+</p>
 
-*Nightshift, level 3: Back Alleys.*
+*Zonefall, mission 1 (left) and Nightshift, level 3 (right). Both run in the browser.*
 
 Open to small paid work: bug fixes, web builds, Android apps.
 
