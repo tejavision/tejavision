@@ -2,7 +2,7 @@
 
 I build small games and tools, and make Telugu animation Shorts. Most of the code here is built with AI assistance.
 
-**23 pull requests of mine are merged in other people's projects.** Their maintainers, in their own words:
+**More than twenty of my pull requests are merged in other people's projects.** Their maintainers, in their own words:
 
 > "Thanks @tejavision, merged." — **Drix10**, [ai-resources](https://github.com/Drix10/ai-resources/pull/249), 18 PRs merged there
 >
@@ -70,7 +70,7 @@ Pull requests I wrote and got merged into other people's projects. Each one is a
 
 - Suggested `pub get` and the tests for Dart and Flutter apps — [#51](https://github.com/modjolt/modjolt/pull/51)
 
-Six more are open right now and thirteen were closed without merge, mostly duplicates of a fix that landed first or already fixed upstream. In the projects above the maintainer assigned me follow-up issues after the first merges.
+Some are still open and a few were closed without merge, mostly duplicates of a fix that landed first or already fixed upstream. In the projects above the maintainer assigned me follow-up issues after the first merges.
 
 ## Telugu videos
 
