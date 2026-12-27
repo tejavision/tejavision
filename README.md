@@ -35,7 +35,8 @@ Open to small paid work: bug fixes, web builds, Android apps.
 
 Pull requests I wrote and got merged into other people's projects. Each one is a fix to a live issue in that project, not a typo pass, and each links to the PR so you can read the diff and the review.
 
-**Drix10/ai-resources** (a 100,000-briefing AI news archive; 18 merged)
+<details>
+<summary><strong>Drix10/ai-resources</strong> (a 100,000-briefing AI news archive; 18 merged)</summary>
 
 - Stopped CDNs caching the 400 for an unknown category — [#249](https://github.com/Drix10/ai-resources/pull/249)
 - Advertised the weekly RSS feed in the page head — [#253](https://github.com/Drix10/ai-resources/pull/253)
@@ -56,19 +57,30 @@ Pull requests I wrote and got merged into other people's projects. Each one is a
 - JSON-LD on the topic pages and the release timeline — [#327](https://github.com/Drix10/ai-resources/pull/327)
 - A release word in a note, a date or a count is not a release — [#328](https://github.com/Drix10/ai-resources/pull/328)
 
-**zeyadelshreef99/local-memory-bridge** (encrypted project memory for coding agents; 3 merged)
+</details>
+
+<details>
+<summary><strong>zeyadelshreef99/local-memory-bridge</strong> (encrypted project memory for coding agents; 3 merged)</summary>
 
 - Normalised ta marbuta in search, so Arabic spellings of the same word match, with tests — [#32](https://github.com/zeyadelshreef99/local-memory-bridge/pull/32)
 - Said which base64 `LMB_VAULT_KEY` expects, and why a urlsafe key is rejected — [#33](https://github.com/zeyadelshreef99/local-memory-bridge/pull/33)
 - Fell back to a marked relaxed match when the strict whole-word search finds nothing — [#34](https://github.com/zeyadelshreef99/local-memory-bridge/pull/34)
 
-**Gradiated/grad** (open-source post-training stack; 1 merged)
+</details>
+
+<details>
+<summary><strong>Gradiated/grad</strong> (open-source post-training stack; 1 merged)</summary>
 
 - Bounded each status poll by what is left of the wait timeout — [#275](https://github.com/Gradiated/grad/pull/275)
 
-**modjolt/modjolt** (modding for Claude Code; 1 merged)
+</details>
+
+<details>
+<summary><strong>modjolt/modjolt</strong> (modding for Claude Code; 1 merged)</summary>
 
 - Suggested `pub get` and the tests for Dart and Flutter apps — [#51](https://github.com/modjolt/modjolt/pull/51)
+
+</details>
 
 Some are still open and a few were closed without merge, mostly duplicates of a fix that landed first or already fixed upstream. In the projects above the maintainer assigned me follow-up issues after the first merges.
 
