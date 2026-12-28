@@ -12,7 +12,7 @@ I build small games and tools, and make Telugu animation Shorts. Most of the cod
 >
 > "I really appreciate you taking the time to contribute." — **codePascal**, [transcripts18xx #22](https://github.com/codePascal/transcripts18xx/pull/22)
 
-**Play something right now:** [Zonefall: Arena Legends](https://tejavision.github.io/Zonefall_Arena21/) — a 2D survival shooter with 120 missions, in the browser, nothing to install. [Nightshift](https://tejavision.github.io/nightshift/) — a side-view shooter with ten levels, same deal.
+**Play something right now:** [Zonefall: Arena Legends](https://tejavision.github.io/Zonefall_Arena21/) — a 2D survival shooter with 120 missions, in the browser, nothing to install. [Nightshift](https://tejavision.github.io/nightshift/) — a side-view shooter with twenty levels, same deal.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/tejavision/Zonefall_Arena21/main/docs/zonefall-mission-1.png" alt="Zonefall, mission 1: Training Grounds" height="250" />
@@ -26,7 +26,7 @@ Open to small paid work: bug fixes, web builds, Android apps.
 ## What I'm building
 
 - **[Zonefall: Arena Legends](https://github.com/tejavision/Zonefall_Arena21)**. Offline 2D survival shooter for Android and the browser. 120 campaign missions, 23 arenas, bot battles, touch controls. [Play in the browser](https://tejavision.github.io/Zonefall_Arena21/).
-- **[Nightshift](https://github.com/tejavision/nightshift)**. 2D side-view shooter for Android in a single HTML file. Ten levels, two boss fights, no permissions, fully offline. [Play in the browser](https://tejavision.github.io/nightshift/).
+- **[Nightshift](https://github.com/tejavision/nightshift)**. 2D side-view shooter for Android and the browser. Twenty levels, nineteen enemy types, four boss fights, no permissions, fully offline. [Play in the browser](https://tejavision.github.io/nightshift/).
 - **[SafeSlot](https://github.com/tejavision/SafeSlot)**. Offline Android password manager. No ads, no subscription, encrypted on the phone.
 - **[SquatAlarm](https://github.com/tejavision/SquatAlarm)**. Android alarm that only stops when you do the squats.
 - **[The Age of Robotic Singularity](https://github.com/tejavision/the-age-of-robotic-singularity)**. A short free book about what changes when a machine can improve itself. EPUB and PDF.
