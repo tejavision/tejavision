@@ -27,8 +27,8 @@ Open to small paid work: bug fixes, web builds, Android apps.
 
 - **[Zonefall: Arena Legends](https://github.com/tejavision/Zonefall_Arena21)**. Offline 2D survival shooter for Android and the browser. 120 campaign missions, 23 arenas, bot battles, touch controls. [Play in the browser](https://tejavision.github.io/Zonefall_Arena21/).
 - **[Nightshift](https://github.com/tejavision/nightshift)**. 2D side-view shooter for Android and the browser. Twenty levels, nineteen enemy types, four boss fights, no permissions, fully offline. [Play in the browser](https://tejavision.github.io/nightshift/).
-- **[SafeSlot](https://github.com/tejavision/SafeSlot)**. Offline Android password manager. No ads, no subscription, encrypted on the phone.
-- **[SquatAlarm](https://github.com/tejavision/SquatAlarm)**. Android alarm that only stops when you do the squats.
+- **[SafeSlot](https://github.com/tejavision/SafeSlot)**. Offline Android password manager. No ads, no subscription, encrypted on the phone. [Download the APK](https://github.com/tejavision/SafeSlot/releases/latest).
+- **[SquatAlarm](https://github.com/tejavision/SquatAlarm)**. Android alarm that only stops when you do the squats. [Download the APK](https://github.com/tejavision/SquatAlarm/releases/latest).
 - **[The Age of Robotic Singularity](https://github.com/tejavision/the-age-of-robotic-singularity)**. A short free book about what changes when a machine can improve itself. EPUB and PDF.
 
 ## Open source contributions
