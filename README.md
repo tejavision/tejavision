@@ -2,16 +2,6 @@
 
 I build small games and tools, and make Telugu animation Shorts. Most of the code here is built with AI assistance.
 
-**More than twenty of my pull requests are merged in other people's projects.** Their maintainers, in their own words:
-
-> "Thanks @tejavision, merged." — **Drix10**, [ai-resources](https://github.com/Drix10/ai-resources/pull/249), 18 PRs merged there
->
-> "Thank you @tejavision — format is clean and all 6 checks are green... Appreciate you sticking with the CI/format rounds." — **zeyadelshreef99**, [local-memory-bridge #34](https://github.com/zeyadelshreef99/local-memory-bridge/pull/34)
->
-> "@tejavision thank you for the contribution! This is merged now and will go out in the next release." — **joshsny**, [Gradiated #275](https://github.com/Gradiated/grad/pull/275)
->
-> "I really appreciate you taking the time to contribute." — **codePascal**, [transcripts18xx #22](https://github.com/codePascal/transcripts18xx/pull/22)
-
 **Play something right now:** [Zonefall: Arena Legends](https://tejavision.github.io/Zonefall_Arena21/) — a 2D survival shooter with 120 missions, in the browser, nothing to install. [Nightshift](https://tejavision.github.io/nightshift/) — a side-view shooter with twenty levels, same deal.
 
 <p align="center">
@@ -21,14 +11,20 @@ I build small games and tools, and make Telugu animation Shorts. Most of the cod
 </p>
 <p align="center"><em>Zonefall, mission 1 (left). Nightshift, level 3 (right).</em></p>
 
+**More than twenty of my pull requests are merged in other people's projects.** Their maintainers, in their own words:
+
+> "Thanks @tejavision, merged." — **Drix10**, [ai-resources](https://github.com/Drix10/ai-resources/pull/249), 18 PRs merged there
+>
+> "Thank you @tejavision — format is clean and all 6 checks are green... Appreciate you sticking with the CI/format rounds." — **zeyadelshreef99**, [local-memory-bridge #34](https://github.com/zeyadelshreef99/local-memory-bridge/pull/34)
+
 Open to small paid work: bug fixes, web builds, Android apps.
 
 ## What I'm building
 
 - **[Zonefall: Arena Legends](https://github.com/tejavision/Zonefall_Arena21)**. Offline 2D survival shooter for Android and the browser. 120 campaign missions, 23 arenas, bot battles, touch controls. [Play in the browser](https://tejavision.github.io/Zonefall_Arena21/).
 - **[Nightshift](https://github.com/tejavision/nightshift)**. 2D side-view shooter for Android and the browser. Twenty levels, nineteen enemy types, four boss fights, no permissions, fully offline. [Play in the browser](https://tejavision.github.io/nightshift/).
-- **[SafeSlot](https://github.com/tejavision/SafeSlot)**. Offline Android password manager. No ads, no subscription, encrypted on the phone. [Download the APK](https://github.com/tejavision/SafeSlot/releases/latest).
-- **[SquatAlarm](https://github.com/tejavision/SquatAlarm)**. Android alarm that only stops when you do the squats. [Download the APK](https://github.com/tejavision/SquatAlarm/releases/latest).
+- **[SafeSlot](https://github.com/tejavision/SafeSlot)**. Offline Android password manager. No ads, no subscription, encrypted on the phone.
+- **[SquatAlarm](https://github.com/tejavision/SquatAlarm)**. Android alarm that only stops when you do the squats.
 - **[The Age of Robotic Singularity](https://github.com/tejavision/the-age-of-robotic-singularity)**. A short free book about what changes when a machine can improve itself. EPUB and PDF.
 
 ## Open source contributions
