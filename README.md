@@ -25,7 +25,7 @@ Open to small paid work: bug fixes, web builds, Android apps.
 - **[Nightshift](https://github.com/tejavision/nightshift)**. 2D side-view shooter for Android and the browser. Twenty levels, nineteen enemy types, four boss fights, no permissions, fully offline. [Play in the browser](https://tejavision.github.io/nightshift/).
 - **[SafeSlot](https://github.com/tejavision/SafeSlot)**. Offline Android password manager. No ads, no subscription, encrypted on the phone.
 - **[SquatAlarm](https://github.com/tejavision/SquatAlarm)**. Android alarm that only stops when you do the squats.
-- **[The Age of Robotic Singularity](https://github.com/tejavision/the-age-of-robotic-singularity)**. A short free book about what changes when a machine can improve itself. EPUB and PDF.
+- **[The Age of Robotic Singularity](https://github.com/tejavision/the-age-of-robotic-singularity)**. A short free book about what changes when a machine can improve itself. [EPUB](https://github.com/tejavision/the-age-of-robotic-singularity/blob/main/The-Age-of-Robotic-Singularity.epub) and [PDF](https://github.com/tejavision/the-age-of-robotic-singularity/blob/main/The-Age-of-Robotic-Singularity-6x9.pdf).
 
 ## Open source contributions
 
